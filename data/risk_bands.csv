@@ -1,0 +1,40 @@
+Income_Category,Card_Category,Risk_Band,Total_Customers,Avg_Revolving_Balance
+"Less than $40K",Blue,"Medium Risk (30-74%)",1573,1505.97
+"$40K - $60K",Blue,"Medium Risk (30-74%)",666,1565.16
+"$80K - $120K",Blue,"Low Risk (<30%)",1122,1069.05
+"Less than $40K",Blue,"Low Risk (<30%)",1393,443.90
+Unknown,Blue,"Low Risk (<30%)",721,828.08
+"$120K +",Blue,"Low Risk (<30%)",550,1099.29
+"Less than $40K",Blue,"High Risk (>=75%)",437,2058.16
+"$60K - $80K",Blue,"Low Risk (<30%)",919,932.96
+"$40K - $60K",Blue,"Low Risk (<30%)",853,713.97
+"Less than $40K",Silver,"Low Risk (<30%)",130,1226.96
+"$80K - $120K",Blue,"High Risk (>=75%)",50,2096.74
+Unknown,Blue,"Medium Risk (30-74%)",276,1670.82
+"$60K - $80K",Blue,"Medium Risk (30-74%)",297,1649.13
+"$80K - $120K",Silver,"Low Risk (<30%)",117,1200.30
+"$80K - $120K",Blue,"Medium Risk (30-74%)",223,1703.37
+"$120K +",Gold,"Low Risk (<30%)",18,1402.39
+"$60K - $80K",Silver,"Low Risk (<30%)",96,1074.85
+"$40K - $60K",Silver,"Low Risk (<30%)",99,1111.92
+Unknown,Silver,"Low Risk (<30%)",53,1342.85
+"Less than $40K",Gold,"Low Risk (<30%)",24,1154.63
+"$40K - $60K",Blue,"High Risk (>=75%)",156,2026.94
+"$80K - $120K",Gold,"Low Risk (<30%)",21,1165.71
+"$120K +",Blue,"Medium Risk (30-74%)",91,1734.98
+Unknown,Blue,"High Risk (>=75%)",48,1940.06
+"$40K - $60K",Gold,"Low Risk (<30%)",14,1293.71
+"$60K - $80K",Blue,"High Risk (>=75%)",57,2049.56
+"Less than $40K",Platinum,"Low Risk (<30%)",4,987.25
+"$120K +",Silver,"Low Risk (<30%)",60,1417.08
+"$60K - $80K",Gold,"Low Risk (<30%)",28,1545.50
+"$120K +",Platinum,"Low Risk (<30%)",4,1726.00
+Unknown,Gold,"Low Risk (<30%)",8,1366.13
+"$60K - $80K",Platinum,"Low Risk (<30%)",4,1659.25
+"$80K - $120K",Platinum,"Low Risk (<30%)",2,1627.00
+"$120K +",Blue,"High Risk (>=75%)",4,2217.50
+"$60K - $80K",Gold,"Medium Risk (30-74%)",1,2201.00
+Unknown,Platinum,"Low Risk (<30%)",5,804.40
+"$40K - $60K",Platinum,"Low Risk (<30%)",1,593.00
+"$40K - $60K",Gold,"Medium Risk (30-74%)",1,1474.00
+Unknown,Gold,"Medium Risk (30-74%)",1,2517.00
